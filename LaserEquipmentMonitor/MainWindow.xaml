@@ -1,0 +1,63 @@
+<Window x:Class="LaserEquipmentMonitor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Laser Equipment Monitor"
+        Width="900"
+        Height="560"
+        MinWidth="700"
+        MinHeight="450"
+        WindowStartupLocation="CenterScreen"
+        Background="#101820">
+    <Grid Margin="32">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock Foreground="#56C7FF"
+                       FontSize="14"
+                       FontWeight="SemiBold"
+                       Text="INDUSTRIAL WORKSTATION" />
+            <TextBlock Margin="0,8,0,0"
+                       Foreground="White"
+                       FontSize="36"
+                       FontWeight="Bold"
+                       Text="Laser Equipment Monitor" />
+        </StackPanel>
+
+        <Border Grid.Row="1"
+                Margin="0,32"
+                Padding="32"
+                Background="#1C2A35"
+                BorderBrush="#334A5C"
+                BorderThickness="1"
+                CornerRadius="8">
+            <StackPanel VerticalAlignment="Center">
+                <Ellipse Width="18"
+                         Height="18"
+                         Margin="0,0,0,18"
+                         HorizontalAlignment="Center"
+                         Fill="#8A9BA8" />
+                <TextBlock HorizontalAlignment="Center"
+                           Foreground="White"
+                           FontSize="24"
+                           FontWeight="SemiBold"
+                           Text="Application foundation ready" />
+                <TextBlock Margin="0,12,0,0"
+                           HorizontalAlignment="Center"
+                           Foreground="#B8C5CE"
+                           FontSize="15"
+                           Text="Equipment monitoring features will be added one milestone at a time."
+                           TextAlignment="Center"
+                           TextWrapping="Wrap" />
+            </StackPanel>
+        </Border>
+
+        <TextBlock Grid.Row="2"
+                   HorizontalAlignment="Right"
+                   Foreground="#7F929F"
+                   Text="Milestone 1 • .NET 8 • WPF" />
+    </Grid>
+</Window>

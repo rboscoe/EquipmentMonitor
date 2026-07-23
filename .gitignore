@@ -1,0 +1,37 @@
+# Visual Studio user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET build output
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+
+# Package and tool caches
+packages/
+.dotnet-cli/
+.nuget/
+.localappdata/
+*.nupkg
+
+# Generated application data
+Logs/
+*.log
+Exports/
+*.csv
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Code coverage output
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
