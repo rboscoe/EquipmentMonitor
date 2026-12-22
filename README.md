@@ -59,4 +59,4 @@ Screenshots will be added as the dashboard is developed.
 
 ## License
 
-This project is intended for educational and portfolio use.
+This project is intended for educational use.
