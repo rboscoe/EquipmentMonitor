@@ -1,6 +1,6 @@
 # Laser Equipment Monitor
 
-Laser Equipment Monitor is a portfolio-quality Windows desktop application that will simulate an industrial laser workstation. It is being developed incrementally so each design decision can be understood, tested, and discussed in a software engineering interview.
+Laser Equipment Monitor is a Windows desktop application that will simulate an industrial laser workstation. It is being developed incrementally so each design decision can be understood, tested, and discussed in a software engineering interview.
 
 ## Current status
 
